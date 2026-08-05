@@ -1,0 +1,6 @@
+{
+  "name": "VidyaPortal - LMS & Video Security Platform",
+  "description": "Comprehensive Student and Admin/Teacher Learning Portal with email OTP login, class-based access control, watermarked streaming, and security audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
